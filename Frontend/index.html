@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Company Assistant</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">A</div>
+  <h1>Company Assistant</h1>
+  <span class="subtitle">Answers grounded in internal docs</span>
+</header>
+
+<div id="chat-window">
+  <div class="empty-state" id="empty-state">
+    <h2>Ask about company docs, policies, or projects</h2>
+    <p>Answers are pulled from your internal knowledge base.</p>
+  </div>
+</div>
+
+<div id="input-area">
+  <form id="input-form" onsubmit="return false;">
+    <textarea id="user-input" placeholder="Ask about the employee handbook, a project, a policy..." rows="1"></textarea>
+    <button id="send-btn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+  </form>
+  <p class="footer-note">Responses may be incomplete. Verify anything critical against the source document.</p>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
